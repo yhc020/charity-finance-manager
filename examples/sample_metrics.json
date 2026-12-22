@@ -1,0 +1,12 @@
+{
+  "prev_net_assets": 8000000,
+  "prev_total_income": 2500000,
+  "avg_donation_3y": 2000000,
+  "charity_expense_reached": 1150000,
+  "admin_expense": 140000,
+  "fundraising_cost": 30000,
+  "annual_report_flags": {
+    "已上传": true,
+    "四重一致性": true
+  }
+}

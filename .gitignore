@@ -1,0 +1,11 @@
+dist/
+demo-out/
+demo-invoices/
+out/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

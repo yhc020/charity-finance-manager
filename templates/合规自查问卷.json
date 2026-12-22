@@ -1,0 +1,45 @@
+{
+  "机构名称": "",
+  "机构类型": "foundation_private",
+  "填报期间": "",
+  "年度指标": {
+    "prev_net_assets": 0,
+    "prev_total_income": 0,
+    "avg_donation_3y": 0,
+    "charity_expense_reached": 0,
+    "admin_expense": 0,
+    "fundraising_cost": 0
+  },
+  "annual_report_flags": {
+    "已上传": false,
+    "四重一致性": false,
+    "法定代表人签名": false,
+    "监事签名": false,
+    "业务主管单位初审": false,
+    "专项信息审核报告": false
+  },
+  "自查项": {
+    "已建立财务与资产管理制度": false,
+    "已明确支出审批权限": false,
+    "已建立投资负面清单": false,
+    "重大投资经理事会2/3决议": false,
+    "投资专项档案保存不少于20年": false,
+    "关联方名单已于5月31日前报送": false,
+    "关联交易已30日内公开": false,
+    "劳务费已代扣代缴个税": false,
+    "应税收入已单独核算": false,
+    "免税资格在有效期内": false,
+    "限定性资金无挪用": false,
+    "限定性资金台账与账面一致": false,
+    "票据与凭证双向勾稽": false,
+    "无白条入账": false,
+    "无账外账": false,
+    "年度审计报告已出具": false,
+    "重大公益项目已专项审计": false,
+    "会计档案已装订归档": false,
+    "银行对账单齐全并编制余额调节表": false,
+    "固定资产已盘点": false
+  },
+  "整改记录": [],
+  "说明": "本问卷用于合规体检单的年度自查部分；annual_report_flags 会直接影响 R16 判定。"
+}
